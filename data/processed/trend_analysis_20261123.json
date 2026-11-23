@@ -1,0 +1,483 @@
+{
+  "by_goods_category": {
+    "기타": {
+      "count": 494,
+      "success_rate_pct": 86.4,
+      "achieved_rate": {
+        "mean": 2301.1,
+        "median": 2033.0,
+        "count": 494
+      },
+      "backers": {
+        "mean": 454.4,
+        "median": 241.0,
+        "count": 494
+      },
+      "raised_amount": {
+        "mean": 21171177.0,
+        "median": 11277350.0,
+        "count": 494
+      },
+      "avg_trend_score": 60.08,
+      "saturation_inv": 0.0,
+      "early_success_count": 0
+    },
+    "데스크소품": {
+      "count": 7,
+      "success_rate_pct": 71.4,
+      "achieved_rate": {
+        "mean": 1707.9,
+        "median": 1981.0,
+        "count": 7
+      },
+      "backers": {
+        "mean": 281.6,
+        "median": 235.0,
+        "count": 7
+      },
+      "raised_amount": {
+        "mean": 14926045.7,
+        "median": 9905500.0,
+        "count": 7
+      },
+      "avg_trend_score": 67.1,
+      "saturation_inv": 76.7,
+      "early_success_count": 0
+    },
+    "문구": {
+      "count": 78,
+      "success_rate_pct": 83.3,
+      "achieved_rate": {
+        "mean": 2160.5,
+        "median": 1943.0,
+        "count": 78
+      },
+      "backers": {
+        "mean": 476.7,
+        "median": 227.5,
+        "count": 78
+      },
+      "raised_amount": {
+        "mean": 18887203.3,
+        "median": 9921800.0,
+        "count": 78
+      },
+      "avg_trend_score": 57.36,
+      "saturation_inv": 0.0,
+      "early_success_count": 0
+    },
+    "뱃지": {
+      "count": 19,
+      "success_rate_pct": 100.0,
+      "achieved_rate": {
+        "mean": 2745.7,
+        "median": 2043.0,
+        "count": 19
+      },
+      "backers": {
+        "mean": 916.3,
+        "median": 668.0,
+        "count": 19
+      },
+      "raised_amount": {
+        "mean": 19647514.1,
+        "median": 12494000.0,
+        "count": 19
+      },
+      "avg_trend_score": 77.34,
+      "saturation_inv": 36.7,
+      "early_success_count": 0
+    },
+    "의류": {
+      "count": 5,
+      "success_rate_pct": 80.0,
+      "achieved_rate": {
+        "mean": 2480.2,
+        "median": 1939.0,
+        "count": 5
+      },
+      "backers": {
+        "mean": 414.8,
+        "median": 233.0,
+        "count": 5
+      },
+      "raised_amount": {
+        "mean": 17870640.0,
+        "median": 9697600.0,
+        "count": 5
+      },
+      "avg_trend_score": 74.66,
+      "saturation_inv": 83.3,
+      "early_success_count": 0
+    },
+    "인테리어": {
+      "count": 6,
+      "success_rate_pct": 83.3,
+      "achieved_rate": {
+        "mean": 2691.0,
+        "median": 2065.5,
+        "count": 6
+      },
+      "backers": {
+        "mean": 1022.7,
+        "median": 799.5,
+        "count": 6
+      },
+      "raised_amount": {
+        "mean": 16119000.0,
+        "median": 16028750.0,
+        "count": 6
+      },
+      "avg_trend_score": 73.35,
+      "saturation_inv": 80.0,
+      "early_success_count": 0
+    },
+    "인형": {
+      "count": 105,
+      "success_rate_pct": 96.2,
+      "achieved_rate": {
+        "mean": 2901.8,
+        "median": 2162.0,
+        "count": 105
+      },
+      "backers": {
+        "mean": 1273.1,
+        "median": 559.0,
+        "count": 105
+      },
+      "raised_amount": {
+        "mean": 143728813.6,
+        "median": 29971500.0,
+        "count": 105
+      },
+      "avg_trend_score": 66.89,
+      "saturation_inv": 0.0,
+      "early_success_count": 0
+    },
+    "키링": {
+      "count": 37,
+      "success_rate_pct": 86.5,
+      "achieved_rate": {
+        "mean": 2523.0,
+        "median": 1857.0,
+        "count": 37
+      },
+      "backers": {
+        "mean": 902.7,
+        "median": 396.0,
+        "count": 37
+      },
+      "raised_amount": {
+        "mean": 37689947.7,
+        "median": 13002000.0,
+        "count": 37
+      },
+      "avg_trend_score": 61.28,
+      "saturation_inv": 0.0,
+      "early_success_count": 0
+    },
+    "파우치": {
+      "count": 15,
+      "success_rate_pct": 80.0,
+      "achieved_rate": {
+        "mean": 2721.5,
+        "median": 2068.0,
+        "count": 15
+      },
+      "backers": {
+        "mean": 483.8,
+        "median": 267.0,
+        "count": 15
+      },
+      "raised_amount": {
+        "mean": 14905533.5,
+        "median": 12018700.0,
+        "count": 15
+      },
+      "avg_trend_score": 68.01,
+      "saturation_inv": 50.0,
+      "early_success_count": 0
+    },
+    "푸드": {
+      "count": 130,
+      "success_rate_pct": 97.7,
+      "achieved_rate": {
+        "mean": 2612.6,
+        "median": 2182.0,
+        "count": 130
+      },
+      "backers": {
+        "mean": 385.2,
+        "median": 276.5,
+        "count": 130
+      },
+      "raised_amount": {
+        "mean": 14720148.7,
+        "median": 10783000.0,
+        "count": 130
+      },
+      "avg_trend_score": 67.92,
+      "saturation_inv": 0.0,
+      "early_success_count": 0
+    }
+  },
+  "by_platform": {
+    "tumblbug": {
+      "count": 899,
+      "success_rate_pct": 89.0,
+      "achieved_rate": {
+        "mean": 2432.3,
+        "median": 2053.0,
+        "count": 899
+      },
+      "backers": {
+        "mean": 572.3,
+        "median": 285.0,
+        "count": 899
+      }
+    }
+  },
+  "top_projects": [
+    {
+      "title": "진열대 유목민 종착지, 만능 아크릴 진열대",
+      "creator": "아무로키",
+      "link": "https://tumblbug.com/projects/amuroki",
+      "platform": "tumblbug",
+      "goods_category": "아크릴",
+      "achieved_rate": 4015.0,
+      "backers": 119,
+      "raised_amount": 20079000,
+      "early_success": false,
+      "trend_score": 89.34
+    },
+    {
+      "title": "돈,시간을 아끼는 가계부&amp;플래너 갓생KIT",
+      "creator": "먼지네 작업실",
+      "link": "https://tumblbug.com/projects/2025kit",
+      "platform": "tumblbug",
+      "goods_category": "테크",
+      "achieved_rate": 2368.0,
+      "backers": 315,
+      "raised_amount": 11844000,
+      "early_success": false,
+      "trend_score": 88.66
+    },
+    {
+      "title": "TEA전문가 큐가든의 세젤맛 밀크티 2탄!! 밀크티 KIT",
+      "creator": "큐앤리브즈(구, 큐가든)",
+      "link": "https://tumblbug.com/projects/specialmilkteabykewgarden",
+      "platform": "tumblbug",
+      "goods_category": "테크",
+      "achieved_rate": 3884.0,
+      "backers": 414,
+      "raised_amount": 19423500,
+      "early_success": false,
+      "trend_score": 88.66
+    },
+    {
+      "title": "대한제국 버튜버 향아치의 호패 흠모자 용품",
+      "creator": "향아치",
+      "link": "https://tumblbug.com/projects/hyangahchihope",
+      "platform": "tumblbug",
+      "goods_category": "의류",
+      "achieved_rate": 6222.0,
+      "backers": 311,
+      "raised_amount": 31111000,
+      "early_success": false,
+      "trend_score": 86.66
+    },
+    {
+      "title": "세상에 나쁜 길고양이는 없다, &#x27;귀업냥&#x27; 티셔츠 &amp; 뱃지",
+      "creator": "니크 nique",
+      "link": "https://tumblbug.com/projects/nique",
+      "platform": "tumblbug",
+      "goods_category": "의류",
+      "achieved_rate": 2733.0,
+      "backers": 1462,
+      "raised_amount": 40997300,
+      "early_success": false,
+      "trend_score": 86.66
+    },
+    {
+      "title": "발달장애인 디자이너의 손끝에서 탄생한 업사이클링 볼캡",
+      "creator": "토리플리",
+      "link": "https://tumblbug.com/projects/toryplyy",
+      "platform": "tumblbug",
+      "goods_category": "의류",
+      "achieved_rate": 1939.0,
+      "backers": 233,
+      "raised_amount": 9697600,
+      "early_success": false,
+      "trend_score": 86.66
+    },
+    {
+      "title": "&lt;츄잉의 변신은 무죄!&gt; 츄잉 랜덤 아티산 키캡",
+      "creator": "샌던아트",
+      "link": "https://tumblbug.com/projects/sandunart",
+      "platform": "tumblbug",
+      "goods_category": "의류",
+      "achieved_rate": 1507.0,
+      "backers": 67,
+      "raised_amount": 7537400,
+      "early_success": false,
+      "trend_score": 86.66
+    },
+    {
+      "title": "월별구분없이 한번에 정리하는 2023 포스터달력",
+      "creator": "PAW STUDIO",
+      "link": "https://tumblbug.com/projects/2023postercalendar",
+      "platform": "tumblbug",
+      "goods_category": "인테리어",
+      "achieved_rate": 7333.0,
+      "backers": 2619,
+      "raised_amount": 36667000,
+      "early_success": false,
+      "trend_score": 86.0
+    },
+    {
+      "title": "매일의 마음이 모여 완성되는 &#x27;1년 마음 포스터&#x27;",
+      "creator": "한곰곰",
+      "link": "https://tumblbug.com/projects/hangomgom_project",
+      "platform": "tumblbug",
+      "goods_category": "인테리어",
+      "achieved_rate": 4500.0,
+      "backers": 1890,
+      "raised_amount": 27004500,
+      "early_success": false,
+      "trend_score": 86.0
+    },
+    {
+      "title": "매일의 마음이 모여 완성되는 2023 &#x27;1년 마음 포스터&#x27;",
+      "creator": "한곰곰",
+      "link": "https://tumblbug.com/projects/2023_mindposter",
+      "platform": "tumblbug",
+      "goods_category": "인테리어",
+      "achieved_rate": 2314.0,
+      "backers": 780,
+      "raised_amount": 13887000,
+      "early_success": false,
+      "trend_score": 86.0
+    }
+  ],
+  "early_success_projects": [],
+  "saturation_warnings": [
+    {
+      "goods_category": "기타",
+      "count": 494
+    },
+    {
+      "goods_category": "푸드",
+      "count": 130
+    },
+    {
+      "goods_category": "인형",
+      "count": 105
+    },
+    {
+      "goods_category": "문구",
+      "count": 78
+    },
+    {
+      "goods_category": "키링",
+      "count": 37
+    }
+  ],
+  "summary": {
+    "total_projects": 899,
+    "success_rate_pct": 89.0,
+    "avg_achieved_rate": 2432.3,
+    "avg_backers": 572.3,
+    "early_success_count": 0,
+    "has_history": true,
+    "goods_category_counts": {
+      "기타": 494,
+      "푸드": 130,
+      "인형": 105,
+      "문구": 78,
+      "키링": 37,
+      "뱃지": 19,
+      "파우치": 15,
+      "데스크소품": 7,
+      "인테리어": 6,
+      "의류": 5,
+      "테크": 2,
+      "아크릴": 1
+    },
+    "platform_counts": {
+      "tumblbug": 899
+    },
+    "analyzed_at": "2026-11-23T06:06:07.355838"
+  },
+  "week_over_week": {
+    "인테리어": {
+      "current": 73.35,
+      "previous": 66.12,
+      "delta": 7.23,
+      "direction": "up",
+      "new_this_week": false
+    },
+    "파우치": {
+      "current": 68.01,
+      "previous": 72.09,
+      "delta": -4.08,
+      "direction": "down",
+      "new_this_week": false
+    },
+    "문구": {
+      "current": 57.36,
+      "previous": 60.09,
+      "delta": -2.73,
+      "direction": "down",
+      "new_this_week": false
+    },
+    "키링": {
+      "current": 61.28,
+      "previous": 58.6,
+      "delta": 2.68,
+      "direction": "up",
+      "new_this_week": false
+    },
+    "데스크소품": {
+      "current": 67.1,
+      "previous": 68.52,
+      "delta": -1.42,
+      "direction": "down",
+      "new_this_week": false
+    },
+    "푸드": {
+      "current": 67.92,
+      "previous": 69.0,
+      "delta": -1.08,
+      "direction": "down",
+      "new_this_week": false
+    },
+    "인형": {
+      "current": 66.89,
+      "previous": 67.75,
+      "delta": -0.86,
+      "direction": "down",
+      "new_this_week": false
+    },
+    "기타": {
+      "current": 60.08,
+      "previous": 60.35,
+      "delta": -0.27,
+      "direction": "down",
+      "new_this_week": false
+    },
+    "뱃지": {
+      "current": 77.34,
+      "previous": 77.34,
+      "delta": 0.0,
+      "direction": "flat",
+      "new_this_week": false
+    },
+    "의류": {
+      "current": 74.66,
+      "previous": 74.66,
+      "delta": 0.0,
+      "direction": "flat",
+      "new_this_week": false
+    }
+  }
+}
